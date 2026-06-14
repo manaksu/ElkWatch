@@ -1,0 +1,40 @@
+{
+  "name": "elk",
+  "author": "manaksu",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Elk",
+    "uuid": "",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": ["basalt"],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": [],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "IMAGE_ELK_BG",
+          "file": "images/elk_bg.png"
+        },
+        {
+          "type": "font",
+          "name": "FONT_SPACE_GROTESK_BOLD_38",
+          "file": "fonts/SpaceGrotesk-Bold.ttf",
+          "characterRegex": "[0-9: ]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_SPACE_GROTESK_MEDIUM_22",
+          "file": "fonts/SpaceGrotesk-Medium.ttf",
+          "characterRegex": "[A-Z ]"
+        }
+      ]
+    }
+  }
+}
